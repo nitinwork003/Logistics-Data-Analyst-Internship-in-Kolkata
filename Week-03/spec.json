@@ -1,0 +1,26 @@
+{
+  "title": "Monthly delivery performance",
+  "source": "shipments.csv",
+  "measures": [
+    [
+      "On-time rate",
+      "AVERAGE(Analysis[on_time])",
+      "0.0%"
+    ],
+    [
+      "Delivery volume",
+      "COUNTROWS(Analysis)",
+      "#,0"
+    ]
+  ],
+  "charts": [
+    [
+      "month",
+      "On-time rate"
+    ],
+    [
+      "month",
+      "Delivery volume"
+    ]
+  ]
+}

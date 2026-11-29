@@ -1,0 +1,3 @@
+On-time rate = AVERAGE(Analysis[on_time])
+
+Delivery volume = COUNTROWS(Analysis)
