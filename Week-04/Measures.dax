@@ -1,0 +1,3 @@
+Forecast minutes saved = CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = "Forecast priority")
+
+Booking-order minutes saved = CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = "Booking order")

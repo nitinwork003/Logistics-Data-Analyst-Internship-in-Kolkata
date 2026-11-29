@@ -1,0 +1,67 @@
+{
+  "name": "Logistics",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Analysis",
+        "columns": [
+          {
+            "name": "policy",
+            "dataType": "string",
+            "sourceColumn": "policy",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "slots_per_day",
+            "dataType": "int64",
+            "sourceColumn": "slots_per_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "used_slots",
+            "dataType": "int64",
+            "sourceColumn": "used_slots",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "late_minutes_saved",
+            "dataType": "double",
+            "sourceColumn": "late_minutes_saved",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "extra_on_time",
+            "dataType": "int64",
+            "sourceColumn": "extra_on_time",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Forecast minutes saved",
+            "expression": "CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = \"Forecast priority\")",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Booking-order minutes saved",
+            "expression": "CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = \"Booking order\")",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Analysis",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(Binary.Decompress(Binary.FromText(\"bc1NDoMgFATgvafwABMCKD9uu+g1CJGXhtSKAWzq7Wu6ssZZvnn5ZklTHDeUKdXiFsou+A1roeB+J0y+knvFea1UXPFvCqBPzd6l2dX4ouaeMo2+1HbJMeVYN0goBdVzxiFVc0vpGedHm3KgvHeaY7BM8EMkzAXTw0pYbpk+vAp0Z7KHkPtSP7AOQl1AGtbAir3/2+zMCdIQlu++ZXI4REGa5gs=\", BinaryEncoding.Base64), Compression.Deflate), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{\"policy\", type text}, {\"slots_per_day\", Int64.Type}, {\"used_slots\", Int64.Type}, {\"late_minutes_saved\", type number}, {\"extra_on_time\", Int64.Type}}, \"en-US\")"
+            }
+          }
+        ]
+      }
+    ],
+    "defaultPowerBIDataSourceVersion": "powerBI_V3"
+  }
+}

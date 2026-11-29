@@ -1,0 +1,7 @@
+policy,slots_per_day,used_slots,late_minutes_saved,extra_on_time
+Forecast priority,2,55,540.0,25
+Booking order,2,60,98.10000000000002,7
+Forecast priority,4,82,808.6000000000001,35
+Booking order,4,120,249.29999999999998,15
+Forecast priority,6,87,819.3000000000002,37
+Booking order,6,180,358.29999999999995,27

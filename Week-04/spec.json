@@ -1,0 +1,26 @@
+{
+  "title": "Priority capacity scenarios",
+  "source": "scenarios.csv",
+  "measures": [
+    [
+      "Forecast minutes saved",
+      "CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = \"Forecast priority\")",
+      "#,0.0"
+    ],
+    [
+      "Booking-order minutes saved",
+      "CALCULATE(SUM(Analysis[late_minutes_saved]), Analysis[policy] = \"Booking order\")",
+      "#,0.0"
+    ]
+  ],
+  "charts": [
+    [
+      "slots_per_day",
+      "Forecast minutes saved"
+    ],
+    [
+      "slots_per_day",
+      "Booking-order minutes saved"
+    ]
+  ]
+}
