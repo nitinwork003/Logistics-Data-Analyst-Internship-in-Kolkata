@@ -1,4 +1,4 @@
-# Kolkata last-mile logistics | Four internship projects
+# Logistics Data Analyst Internship in Kolkata 
 
 Start with Week_1_Report.docx in 01_Strategy. Each topic folder is self-contained and can be submitted or uploaded to GitHub separately. Use the Word report for a document submission, or the complete folder to share the working project.
 
