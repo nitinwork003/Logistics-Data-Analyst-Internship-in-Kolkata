@@ -1,0 +1,26 @@
+{
+  "title": "Incoming data quality",
+  "source": "audit.csv",
+  "measures": [
+    [
+      "Affected records",
+      "SUM(Analysis[affected])",
+      "0"
+    ],
+    [
+      "Share of audit events",
+      "DIVIDE(SUM(Analysis[affected]), CALCULATE(SUM(Analysis[affected]), ALL(Analysis)))",
+      "0.0%"
+    ]
+  ],
+  "charts": [
+    [
+      "issue",
+      "Affected records"
+    ],
+    [
+      "issue",
+      "Share of audit events"
+    ]
+  ]
+}

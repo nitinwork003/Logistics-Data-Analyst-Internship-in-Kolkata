@@ -1,0 +1,55 @@
+{
+  "name": "Logistics",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Analysis",
+        "columns": [
+          {
+            "name": "issue",
+            "dataType": "string",
+            "sourceColumn": "issue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "affected",
+            "dataType": "int64",
+            "sourceColumn": "affected",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "treatment",
+            "dataType": "string",
+            "sourceColumn": "treatment",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Affected records",
+            "expression": "SUM(Analysis[affected])",
+            "formatString": "0"
+          },
+          {
+            "name": "Share of audit events",
+            "expression": "DIVIDE(SUM(Analysis[affected]), CALCULATE(SUM(Analysis[affected]), ALL(Analysis)))",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Analysis",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(Binary.Decompress(Binary.FromText(\"bY7BDcIwEAT/ruIKOKQgJJQCgBc8QDRwshc4YTuRfSHwowc6pBKSP+8d7YzWOoDlcoE3BLYCsYRsbvsUbxSGPqoXA7d8QuoeoIJ+YhDId/3L7SWDao8YNV951fC5aCLJgUwtYuGlwm20mmQP6garGkDL7/vTNnRPvGz4OEiRbJrhDlrr9DNzvkuz9M84Qq8349WadxojjWq3KcpkYgLFuSchqGT3Aw==\", BinaryEncoding.Base64), Compression.Deflate), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{\"issue\", type text}, {\"affected\", Int64.Type}, {\"treatment\", type text}}, \"en-US\")"
+            }
+          }
+        ]
+      }
+    ],
+    "defaultPowerBIDataSourceVersion": "powerBI_V3"
+  }
+}

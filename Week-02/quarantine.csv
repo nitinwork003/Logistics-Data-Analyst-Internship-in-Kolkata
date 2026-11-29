@@ -1,0 +1,19 @@
+id,date,lane,km,kg,peak,rain,promise_min,actual_min,cost_inr,reason
+K00172,2026-01-11,Howrah,21.1,2.38,0,0,145,,109.0,missing delivery outcome
+K00244,2026-01-14,Barasat,28.6,2.7,1,0,170,,137.14,missing delivery outcome
+K00253,2026-01-15,Howrah,16.7,4.42,0,0,145,,90.28,missing delivery outcome
+K00265,2026-01-16,Central,12.1,4.05,1,0,100,,87.08,missing delivery outcome
+K00272,2026-01-16,Central,1050.0,3.89,1,0,100,81.3,86.02,distance outside service area
+K00450,2026-01-27,Central,6.7,2.26,0,0,100,,64.24,missing delivery outcome
+K00456,2026-01-27,Howrah,1739.9999999999998,7.15,0,1,145,111.7,105.98,distance outside service area
+K00787,2026-02-15,Central,9.9,3.54,0,0,100,,78.4,missing delivery outcome
+K00963,2026-02-27,Salt Lake,1010.0,2.6,1,0,130,100.8,78.34,distance outside service area
+K01040,2026-03-03,Central,970.0,9.81,1,0,100,95.5,88.28,distance outside service area
+K01297,2026-03-18,Barasat,2630.0,5.4,0,0,170,135.6,120.35,distance outside service area
+K01630,2026-04-06,Howrah,1630.0,4.63,0,0,145,96.3,98.61,distance outside service area
+K01831,2026-04-18,Salt Lake,12.1,3.06,0,0,130,,79.38,missing delivery outcome
+K01855,2026-04-19,Howrah,2060.0,1.75,1,0,145,165.5,114.98,distance outside service area
+K01961,2026-04-25,Howrah,1660.0000000000002,5.61,0,0,145,101.7,99.78,distance outside service area
+K02611,2026-05-29,Central,1000.0,1.56,1,0,100,105.3,81.08,distance outside service area
+K02700,2026-06-02,Howrah,2360.0,2.4,1,0,145,159.8,117.82,distance outside service area
+K03137,2026-06-23,Howrah,18.6,3.3,0,0,145,,93.33,missing delivery outcome

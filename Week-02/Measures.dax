@@ -1,0 +1,3 @@
+Affected records = SUM(Analysis[affected])
+
+Share of audit events = DIVIDE(SUM(Analysis[affected]), CALCULATE(SUM(Analysis[affected]), ALL(Analysis)))

@@ -1,0 +1,6 @@
+issue,affected,treatment
+Exact duplicate,8,Remove repeated copy
+Lane spelling,30,Trim and title-case
+Distance outside 1–80 km,10,Quarantine
+Missing outcome,8,Quarantine
+Missing weight,36,Fill with retained lane median
