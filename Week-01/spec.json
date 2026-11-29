@@ -1,0 +1,26 @@
+{
+  "title": "Service reliability",
+  "source": "shipments.csv",
+  "measures": [
+    [
+      "Late deliveries",
+      "COUNTROWS(Analysis) - SUM(Analysis[on_time])",
+      "0"
+    ],
+    [
+      "On-time rate",
+      "AVERAGE(Analysis[on_time])",
+      "0.0%"
+    ]
+  ],
+  "charts": [
+    [
+      "lane",
+      "Late deliveries"
+    ],
+    [
+      "lane",
+      "On-time rate"
+    ]
+  ]
+}
